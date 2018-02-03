@@ -41,6 +41,7 @@ I alternate; some times I mix the cards in clumps:
   `top = cutOfDeck.top;`
   `cutOfDeck = null;`
 `}`
+
 And sometimes I bridge the cards:
 
 `public void bridgeShuffle() {`
