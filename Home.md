@@ -29,39 +29,36 @@ I even modeled the shuffle method after the way I personally shuffle:
 
 I alternate; some times I mix the cards in clumps:
 
-	public void clumpShuffle()
-	{		
-		cut();
-			
-		Cut other = cutOfDeck.getNext();
-			
-		int here = 0;
-		
-		for(Card clump = cutOfDeck.drawFromBottom();
-			clump != null;
-			other.setToBottom(clump), clump = cutOfDeck.drawFromBottom()){}
-				
-		top = cutOfDeck.top;
-				
-		cutOfDeck = null;
-	}
+`public void clumpShuffle() {		`
+  `cut();`
+  `Cut other = cutOfDeck.getNext();`
+  `int here = 0;`
+  `for(`
+    `Card clump = cutOfDeck.drawFromBottom();`
+    `clump != null;`
+    `other.setToBottom(clump), clump = cutOfDeck.drawFromBottom()`
+  `){}`
+  `top = cutOfDeck.top;`
+  `cutOfDeck = null;`
+`}`
 And sometimes I bridge the cards:
 
-	public void bridgeShuffle()
-	{
-		cut();
-		
-		for(Cut current = cutOfDeck; cutOfDeck.top != null || (cutOfDeck.getNext()).top != null; current = current.getNext())
-		{			
-			Card  bottom;
-			
-			for(int i = 0, n = SUITS_IN_A_DECK * SUITS_IN_A_DECK; i < n && current.top != null; i++)
-			{
-				bottom = current.removeBottom();
-				
-				add(bottom);
-			}			
-		}		
-		
-		cutOfDeck = null;
-	}
+`public void bridgeShuffle() {`
+  `cut();`
+  `for(`
+    `Cut current = cutOfDeck;`
+    `cutOfDeck.top != null || (cutOfDeck.getNext()).top != null;`
+    `current = current.getNext()`
+  `) {			`
+    `Card bottom;`
+    `for(`
+      `int i = 0, n = SUITS_IN_A_DECK * SUITS_IN_A_DECK;`
+      `i < n && current.top != null;`
+      `i++`
+    `) {`
+      `bottom = current.removeBottom();`
+      `add(bottom);`
+    `}			`
+  `}		`
+  `cutOfDeck = null;`
+`}`
