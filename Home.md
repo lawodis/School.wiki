@@ -19,20 +19,17 @@ Another game I modeled which likely needs far less explanation is Poker.
 Like D&D, Poker also has an obvious building block: the [Card](https://github.com/lawodis/School/blob/master/Card.java) (and in this case its [Handler](https://github.com/lawodis/School/blob/master/CardHandler.java) ). These cards of course are arranged in a [Deck](https://github.com/lawodis/School/blob/master/Deck.java) which is shuffled by the [Dealer](https://github.com/lawodis/School/blob/master/Dealer.java) who deals them into each players [Hand](https://github.com/lawodis/School/blob/master/Hand.java).
 
 I even modeled the shuffle method after the way I personally shuffle:
-`for(int j = 0, n = FOUR_VALUE; j < n; j++)`
-		`{`
-			`for(int i = 0, m = TWO_VALUE; i < m; i++)`
-			`{					`
-				`clumpShuffle();`
-			`}`
-			
-			`bridgeShuffle();`
-		`}		`
-	`}`
+
+`for(int j = 0, n = FOUR_VALUE; j < n; j++) {`
+  `for(int i = 0, m = TWO_VALUE; i < m; i++) {`
+    `clumpShuffle();`
+  `}`
+  `bridgeShuffle();`
+`}`
 
 I alternate; some times I mix the cards in clumps:
 
-	`public void clumpShuffle()
+	public void clumpShuffle()
 	{		
 		cut();
 			
@@ -50,7 +47,7 @@ I alternate; some times I mix the cards in clumps:
 	}
 And sometimes I bridge the cards:
 
-`	public void bridgeShuffle()
+	public void bridgeShuffle()
 	{
 		cut();
 		
@@ -67,5 +64,4 @@ And sometimes I bridge the cards:
 		}		
 		
 		cutOfDeck = null;
-	}`
-
+	}
