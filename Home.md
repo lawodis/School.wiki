@@ -10,7 +10,7 @@ Most often the first and most effective step is Dice management. Looking through
 1. [Dice](https://github.com/lawodis/School/blob/master/Dice.java), which is thoroughly commented and likely what I submitted
 2. [Die](https://github.com/lawodis/School/blob/master/Die.java), which implements a [Roller](https://github.com/lawodis/School/blob/master/Roller.java) interface and is likely part of some refactor after the fact
 
-This provides the basic building block for something like the [Combat Controller](https://github.com/lawodis/School/blob/master/CombatController.java) I wrote in order to manage characters encounters with enemies. Any time a player attempts an action in D&D with a percent chance of failure then a dice is necessary, often several dice rolled multiple times. This is of course perfectly modeled to be automated.
+This provides the basic building block for something like the [Combat Controller](https://github.com/lawodis/School/blob/master/CombatController.java) I wrote in order to manage players encounters with enemies. Any time a player attempts an action in D&D with a percent chance of failure then a dice is necessary, often several dice rolled multiple times. This is of course perfectly modeled to be automated.
 
 ## Poker
 
@@ -63,3 +63,7 @@ And sometimes I bridge the cards:
   `}		`
   `cutOfDeck = null;`
 `}`
+
+## Ackermann, Graham, Knuth, and xkcd
+
+Switching gears from Object Oriented iteration to functional recursion. I took a 300 level class that explored what made functional and logical languages stand apart from iterative languages. This deep dive came in handy when I had to learn Javascript on the job at EMC. Functional languages in particular had a lot of applications to my calculus and physics classes, but my favorite application of functional recursion was inspired by a [throw away math joke](xkcd.com/207) on the popular web-comic xkcd. I've modeled all the formulas behind the joke [here](https://github.com/lawodis/School/blob/master/xkcd.rkt), but no computer has enough memory to run 2 of the functions (even when I had access to EMC's server farms much later), which of course plays into the joke.
