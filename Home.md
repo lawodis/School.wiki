@@ -30,9 +30,11 @@ I even modeled the shuffle method after the way I personally suffle:
 			
 			bridgeShuffle();
 		}		
-	}
-	
-	public void clumpShuffle()
+	}`
+
+I alternate; some times I mix the cards in clumps:
+
+	`public void clumpShuffle()
 	{		
 		cut();
 			
@@ -48,8 +50,9 @@ I even modeled the shuffle method after the way I personally suffle:
 				
 		cutOfDeck = null;
 	}
-	
-	public void bridgeShuffle()
+And sometimes I bridge the cards:
+
+`	public void bridgeShuffle()
 	{
 		cut();
 		
